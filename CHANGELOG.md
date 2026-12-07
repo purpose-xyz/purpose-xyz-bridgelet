@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Scaffold transferred into `purpose-xyz` with full git history; workflows and inherited automation intentionally excluded.
+- Repository references updated to `purpose-xyz-bridgelet` across documentation and code.
+
 All notable changes to purpose-xyz-bridgelet will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
