@@ -1,6 +1,6 @@
 # Experiment: NFC Tap-to-Share
 
-This document details the implementation of an experimental feature that allows physical disbursement of Bridgelet payments using the Web NFC API.
+This document details the implementation of an experimental feature that allows physical disbursement of purpose-xyz-bridgelet payments using the Web NFC API.
 
 ## Overview
 Currently, payment intents generate a claim URL that must be emailed or manually shared with the recipient. For in-person distributions (e.g. at community events, disaster relief camps, or physical marketplaces), sending emails is slow, error-prone, or impossible if the recipient lacks internet access at that precise moment.

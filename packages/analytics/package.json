@@ -1,5 +1,5 @@
 {
-  "name": "@bridgelet/analytics",
+  "name": "@purpose-xyz-bridgelet/analytics",
   "version": "1.0.0",
   "private": true,
   "main": "./src/index.ts",

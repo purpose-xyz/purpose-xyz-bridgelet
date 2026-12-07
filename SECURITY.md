@@ -2,7 +2,7 @@
 
 ## Overview
 
-Bridgelet is committed to maintaining the security of our infrastructure SDK and protecting users who rely on our ephemeral account system for Stellar payments. Given the financial nature of our platform, we take security vulnerabilities seriously and appreciate the security community's efforts in responsibly disclosing issues.
+purpose-xyz-bridgelet is committed to maintaining the security of our infrastructure SDK and protecting users who rely on our ephemeral account system for Stellar payments. Given the financial nature of our platform, we take security vulnerabilities seriously and appreciate the security community's efforts in responsibly disclosing issues.
 
 This document outlines our security practices, how to report vulnerabilities, and what to expect from our security response process.
 
@@ -21,7 +21,7 @@ We provide security updates for the following versions:
 
 ### How to Report
 
-If you discover a security vulnerability in Bridgelet, please report it responsibly by emailing:
+If you discover a security vulnerability in purpose-xyz-bridgelet, please report it responsibly by emailing:
 
 **📧 Security Contact:** aminubabafatima8@gmail.com
 
@@ -101,7 +101,7 @@ Security issues in the following areas are within scope:
 
 The following are generally out of scope:
 
-- Social engineering attacks against Bridgelet team members
+- Social engineering attacks against purpose-xyz-bridgelet team members
 - Physical attacks against infrastructure
 - Denial of Service (DoS) attacks
 - Issues in third-party dependencies (report these to the respective maintainers)
@@ -111,7 +111,7 @@ The following are generally out of scope:
 
 ## Security Model
 
-Bridgelet implements a multi-layered security approach:
+purpose-xyz-bridgelet implements a multi-layered security approach:
 
 ### Key Security Features
 
@@ -147,7 +147,7 @@ We follow a coordinated disclosure process:
 
 ### For Integrators
 
-If you're integrating Bridgelet into your application:
+If you're integrating purpose-xyz-bridgelet into your application:
 
 1. **Keep Dependencies Updated:** Regularly update to the latest stable versions
 2. **Secure Key Management:** Use hardware security modules (HSMs) or secure key management services for production keys
@@ -160,7 +160,7 @@ If you're integrating Bridgelet into your application:
 
 ### For Contributors
 
-If you're contributing to Bridgelet:
+If you're contributing to purpose-xyz-bridgelet:
 
 1. **Code Review:** All code changes require security-focused review
 2. **Dependency Scanning:** Run dependency vulnerability scans before submitting PRs
@@ -227,8 +227,8 @@ Subscribe to repository notifications to stay informed about security updates.
 
 **General Contact:**
 
-- Issues: [GitHub Issues](https://github.com/bridgelet-org/bridgelet/issues) (non-security issues only)
-- Discussions: [GitHub Discussions](https://github.com/bridgelet-org/bridgelet/discussions)
+- Issues: [GitHub Issues](https://github.com/purpose-xyz/purpose-xyz-bridgelet/issues) (non-security issues only)
+- Discussions: [GitHub Discussions](https://github.com/purpose-xyz/purpose-xyz-bridgelet/discussions)
 
 ## Acknowledgments
 
@@ -255,4 +255,4 @@ This security policy is licensed under [CC BY 4.0](https://creativecommons.org/l
 
 **Last Updated:** January 25, 2026
 
-**Thank you for helping keep Bridgelet and our users safe! 🔒**
+**Thank you for helping keep purpose-xyz-bridgelet and our users safe! 🔒**

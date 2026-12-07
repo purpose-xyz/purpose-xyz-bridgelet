@@ -2,7 +2,7 @@
   "name": "bridgelet-e2e",
   "version": "0.1.0",
   "private": true,
-  "description": "End-to-end integration tests for the Bridgelet send → claim → sweep flow",
+  "description": "End-to-end integration tests for the purpose-xyz-bridgelet send → claim → sweep flow",
   "scripts": {
     "test": "playwright test",
     "test:ui": "playwright test --ui",

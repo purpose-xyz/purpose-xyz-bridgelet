@@ -1,6 +1,6 @@
-# Bridgelet Testing Documentation
+# purpose-xyz-bridgelet Testing Documentation
 
-This document provides comprehensive testing guidelines for the Bridgelet project, covering the frontend web app, mobile app, and SDK integration. It includes testing strategies, tooling setup, and best practices for contributors.
+This document provides comprehensive testing guidelines for the purpose-xyz-bridgelet project, covering the frontend web app, mobile app, and SDK integration. It includes testing strategies, tooling setup, and best practices for contributors.
 
 ## Table of Contents
 
@@ -27,7 +27,7 @@ This document provides comprehensive testing guidelines for the Bridgelet projec
 
 ## Testing Philosophy
 
-The Bridgelet testing strategy is built on multiple layers of validation to ensure reliability, security, and correctness of the ephemeral account system. Our approach emphasizes:
+The purpose-xyz-bridgelet testing strategy is built on multiple layers of validation to ensure reliability, security, and correctness of the ephemeral account system. Our approach emphasizes:
 
 - **Security First:** All financial interactions are thoroughly tested to prevent vulnerabilities
 - **Deterministic Testing:** Tests should be reproducible and not dependent on external state
@@ -258,7 +258,7 @@ import { test, expect } from '@playwright/test';
 test('loads the homepage', async ({ page }) => {
   await page.goto('/');
   await expect(
-    page.getByRole('heading', { name: /bridgelet payment flows/i }),
+    page.getByRole('heading', { name: /purpose-xyz-bridgelet payment flows/i }),
   ).toBeVisible();
 });
 ```
@@ -304,13 +304,13 @@ type Story = StoryObj<typeof SharePrompt>;
 
 export const Default: Story = {
   args: {
-    claimUrl: 'https://bridgelet.app/claim/abc123',
+    claimUrl: 'https://purpose-xyz-bridgelet.app/claim/abc123',
   },
 };
 
 export const LongUrl: Story = {
   args: {
-    claimUrl: 'https://bridgelet.app/claim/' + 'x'.repeat(64),
+    claimUrl: 'https://purpose-xyz-bridgelet.app/claim/' + 'x'.repeat(64),
   },
 };
 ```
@@ -434,7 +434,7 @@ mobile/
 
 ## Test Categories
 
-Bridgelet employs a multi-tiered testing strategy across the frontend, mobile, and SDK layers:
+purpose-xyz-bridgelet employs a multi-tiered testing strategy across the frontend, mobile, and SDK layers:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -763,7 +763,7 @@ For full setup instructions including testnet account funding and contract deplo
 
 ## Additional Resources
 
-- [Bridgelet SDK Repository](https://github.com/bridgelet-org/bridgelet-sdk) - Test examples
+- [purpose-xyz-bridgelet SDK Repository](https://github.com/bridgelet-org/bridgelet-sdk) - Test examples
 - [Stellar Testing Documentation](https://developers.stellar.org/learn/fundamentals/stellar-ubiquitous-platform)
 - [Jest Documentation](https://jestjs.io/)
 - [Soroban Testing Guide](https://soroban.stellar.org/docs/learn/testing)
@@ -777,4 +777,4 @@ For full setup instructions including testnet account funding and contract deplo
 ---
 
 **Last Updated:** June 2026
-**Maintained By:** Bridgelet Core Team
+**Maintained By:** purpose-xyz-bridgelet Core Team

@@ -13,7 +13,7 @@
  * mock + happy-path API route interceptors) so they stay deterministic.
  */
 
-import { test, expect, press } from '../fixtures/bridgelet';
+import { test, expect, press } from '../purpose-xyz/purpose-xyz-bridgelet';
 
 test.describe('Send flow', () => {
   test('navigates through all send form steps', async ({ sendPage, page }) => {

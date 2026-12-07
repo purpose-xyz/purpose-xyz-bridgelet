@@ -1,14 +1,14 @@
-# Bridgelet Governance
+# purpose-xyz-bridgelet Governance
 
-This document outlines how the Bridgelet project is governed, how decisions are made, and how contributors can participate in shaping its future.
+This document outlines how the purpose-xyz-bridgelet project is governed, how decisions are made, and how contributors can participate in shaping its future.
 
-Bridgelet is an open-source project built with transparency, inclusivity, and long-term sustainability in mind. Governance processes may evolve as the project grows.
+purpose-xyz-bridgelet is an open-source project built with transparency, inclusivity, and long-term sustainability in mind. Governance processes may evolve as the project grows.
 
 ---
 
 ## 1. Governance Structure
 
-Bridgelet follows a maintainer-led governance model with open community participation.
+purpose-xyz-bridgelet follows a maintainer-led governance model with open community participation.
 
 ### Maintainers
 
@@ -26,7 +26,7 @@ Maintainers act in the best interest of the project and its community.
 
 ## 2. Contributor Levels
 
-Bridgelet recognizes different levels of contribution and responsibility.
+purpose-xyz-bridgelet recognizes different levels of contribution and responsibility.
 
 ### Contributor
 
@@ -101,7 +101,7 @@ For significant architectural or governance changes, contributors are encouraged
 - Major changes require discussion and general agreement among maintainers.
 - Security-sensitive or architectural changes require careful review before merging.
 
-Bridgelet primarily uses consensus-based decision-making rather than formal voting.
+purpose-xyz-bridgelet primarily uses consensus-based decision-making rather than formal voting.
 
 ---
 
@@ -135,7 +135,7 @@ Release cadence may vary depending on project activity.
 
 ### Conflict Resolution
 
-Bridgelet promotes respectful and constructive communication.
+purpose-xyz-bridgelet promotes respectful and constructive communication.
 
 In the event of conflict:
 
@@ -161,7 +161,7 @@ Additional community channels may be introduced as the project grows.
 
 ### Meeting Cadence
 
-Bridgelet does not currently operate on a formal meeting schedule.
+purpose-xyz-bridgelet does not currently operate on a formal meeting schedule.
 
 As the project scales, structured governance meetings or community calls may be introduced.
 
@@ -171,7 +171,7 @@ As the project scales, structured governance meetings or community calls may be 
 
 Governance processes are designed to evolve.
 
-As Bridgelet grows:
+As purpose-xyz-bridgelet grows:
 
 - Roles may become more structured
 - Voting mechanisms may be introduced
@@ -183,7 +183,7 @@ All governance changes will be documented and made publicly accessible.
 
 ## 7. Guiding Principles
 
-Bridgelet governance is guided by:
+purpose-xyz-bridgelet governance is guided by:
 
 - Transparency
 - Security-first decision-making

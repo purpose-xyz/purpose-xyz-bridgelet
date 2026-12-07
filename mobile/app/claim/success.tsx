@@ -60,7 +60,7 @@ export default function ClaimSuccessScreen() {
 
   const handleShare = async () => {
     const message = [
-      'Claim completed on Bridgelet.',
+      'Claim completed on purpose-xyz-bridgelet.',
       `Amount: ${parsedAmount} ${parsedAsset}`,
       `Account: ${parsedAccountId}`,
       parsedTxHash ? `Transaction: ${parsedTxHash}` : '',

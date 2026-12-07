@@ -1,6 +1,6 @@
-# Bridgelet FAQ
+# purpose-xyz-bridgelet FAQ
 
-**Frequently asked questions about the Bridgelet SDK for ephemeral Stellar accounts**
+**Frequently asked questions about the purpose-xyz-bridgelet SDK for ephemeral Stellar accounts**
 
 ---
 
@@ -15,23 +15,23 @@
 
 ## General Overview
 
-### What is Bridgelet?
+### What is purpose-xyz-bridgelet?
 
-Bridgelet is an open-source infrastructure SDK that enables organizations to send payments to recipients who don't have crypto wallets yet. It creates secure, single-use Stellar accounts that automatically bridge recipients into permanent wallets when they claim funds.
+purpose-xyz-bridgelet is an open-source infrastructure SDK that enables organizations to send payments to recipients who don't have crypto wallets yet. It creates secure, single-use Stellar accounts that automatically bridge recipients into permanent wallets when they claim funds.
 
 **The problem:** Mass payments (payroll, aid distribution, airdrops) fail when recipients don't have wallets or understand seed phrases.
 
 **The solution:** Create temporary accounts that recipients can claim without crypto knowledge, then auto-sweep funds to permanent wallets.
 
-### Who is Bridgelet for?
+### Who is purpose-xyz-bridgelet for?
 
-Bridgelet serves three primary audiences:
+purpose-xyz-bridgelet serves three primary audiences:
 
 | Audience | Description |
 |----------|-------------|
 | **Senders** | Organizations (businesses, NGOs, DAOs) that need to distribute funds to many recipients |
 | **Recipients** | End users without crypto knowledge or existing wallets |
-| **Integrators** | Developers building payment platforms who want to embed Bridgelet functionality |
+| **Integrators** | Developers building payment platforms who want to embed purpose-xyz-bridgelet functionality |
 
 ### How does a basic claim flow work?
 
@@ -41,7 +41,7 @@ Bridgelet serves three primary audiences:
 4. **Recipient creates/connects wallet** → Provides destination address
 5. **Funds auto-sweep** → Assets transfer to recipient's permanent wallet
 
-### What assets does Bridgelet support?
+### What assets does purpose-xyz-bridgelet support?
 
 **MVP (v0.1):**
 - Native XLM
@@ -49,9 +49,9 @@ Bridgelet serves three primary audiences:
 
 **Future versions** will expand to additional Stellar-based tokens.
 
-### What blockchain does Bridgelet use?
+### What blockchain does purpose-xyz-bridgelet use?
 
-Bridgelet is built on the **Stellar network** using:
+purpose-xyz-bridgelet is built on the **Stellar network** using:
 - **Soroban smart contracts** for on-chain account restrictions
 - **Horizon API** for account operations
 - **Soroban RPC** for contract interactions
@@ -62,9 +62,9 @@ Both Testnet and Mainnet are supported.
 
 ## Security & Compliance
 
-### Is Bridgelet custodial or non-custodial?
+### Is purpose-xyz-bridgelet custodial or non-custodial?
 
-Bridgelet uses a **non-custodial architecture**. Funds remain in individual on-chain Stellar accounts, not in pooled custody:
+purpose-xyz-bridgelet uses a **non-custodial architecture**. Funds remain in individual on-chain Stellar accounts, not in pooled custody:
 
 - Each ephemeral account is a standard Stellar account on-chain
 - The SDK stores encrypted private keys server-side for sweep operations
@@ -147,9 +147,9 @@ The SDK generates keypairs for ephemeral accounts and stores encrypted secrets s
 
 ### Who is responsible for regulatory compliance?
 
-**Integrators are responsible for compliance** with applicable regulations in their jurisdictions. Bridgelet is infrastructure software, not a regulated financial service.
+**Integrators are responsible for compliance** with applicable regulations in their jurisdictions. purpose-xyz-bridgelet is infrastructure software, not a regulated financial service.
 
-Bridgelet's non-custodial architecture means:
+purpose-xyz-bridgelet's non-custodial architecture means:
 - Funds are held in individual on-chain accounts, not pooled
 - The SDK does not perform money transmission
 - No built-in KYC/AML modules (integrators implement as needed)
@@ -180,7 +180,7 @@ The SDK stores account metadata (public keys, expiration, status). It does **not
 | **Remittances** | Cross-border payments to unbanked recipients |
 | **Rewards Programs** | Distribute crypto rewards without onboarding friction |
 
-### What does it cost to use Bridgelet?
+### What does it cost to use purpose-xyz-bridgelet?
 
 **Per ephemeral account:**
 - **2 XLM** creation cost (Stellar minimum balance requirement)
@@ -192,18 +192,18 @@ The SDK stores account metadata (public keys, expiration, status). It does **not
 
 The 2 XLM base reserve is recovered when the ephemeral account is merged after sweep.
 
-### Why use Bridgelet instead of direct transfers?
+### Why use purpose-xyz-bridgelet instead of direct transfers?
 
-| Direct Transfer | Bridgelet |
+| Direct Transfer | purpose-xyz-bridgelet |
 |-----------------|-----------|
 | Requires recipient's public key upfront | Recipient provides wallet during claim |
 | Recipient must already have a wallet | Works for recipients without wallets |
 | No recovery if address is wrong | Funds return to recovery address if unclaimed |
 | No delivery confirmation | Claim events confirm receipt |
 
-### Can Bridgelet be used for recurring payments?
+### Can purpose-xyz-bridgelet be used for recurring payments?
 
-Bridgelet ephemeral accounts are designed for **single-use, one-time payments**. Each account accepts one inbound payment and performs one outbound sweep.
+purpose-xyz-bridgelet ephemeral accounts are designed for **single-use, one-time payments**. Each account accepts one inbound payment and performs one outbound sweep.
 
 For recurring payments, integrators should:
 - Create a new ephemeral account for each payment cycle
@@ -223,9 +223,9 @@ For recurring payments, integrators should:
 - **Stellar funding account** with XLM for creating ephemeral accounts
 - (Optional) Deployed Soroban contracts for on-chain restrictions
 
-### How does Bridgelet integrate with existing payment systems?
+### How does purpose-xyz-bridgelet integrate with existing payment systems?
 
-Bridgelet integrates via its **REST API**, making it compatible with any system that can make HTTP requests:
+purpose-xyz-bridgelet integrates via its **REST API**, making it compatible with any system that can make HTTP requests:
 
 | System Type | Integration Approach |
 |-------------|---------------------|
@@ -236,12 +236,12 @@ Bridgelet integrates via its **REST API**, making it compatible with any system 
 
 **Integration pattern:**
 1. Your system determines payment recipients and amounts
-2. Call Bridgelet API to create ephemeral accounts
+2. Call purpose-xyz-bridgelet API to create ephemeral accounts
 3. Receive claim URLs in response
 4. Deliver claim URLs through your existing notification channels
 5. Monitor claim status via API or webhooks (when available)
 
-No changes to recipient-facing systems are required. Bridgelet handles the crypto complexity.
+No changes to recipient-facing systems are required. purpose-xyz-bridgelet handles the crypto complexity.
 
 ### How do I create an ephemeral account?
 
@@ -260,7 +260,7 @@ const response = await fetch('http://localhost:3000/accounts', {
 });
 
 const { accountId, publicKey, claimUrl, expiresAt } = await response.json();
-// claimUrl: "https://claim.bridgelet.io/c/eyJhbG..."
+// claimUrl: "https://claim.purpose-xyz-bridgelet.io/c/eyJhbG..."
 ```
 
 ### How does the claim redemption work?
@@ -335,15 +335,15 @@ The following features are planned but **not yet implemented** in the MVP:
 |---------|-------------|--------|
 | **Webhook Notifications** | Event-driven notifications for account lifecycle events (creation, payment, claim, sweep, expiration) | Planned |
 | **Multi-Asset Sweeps** | Support for sweeping multiple token types in a single transaction | Planned |
-| **Bridgelet UI** | Reference frontend implementation for claim flows using Next.js | In development |
+| **purpose-xyz-bridgelet UI** | Reference frontend implementation for claim flows using Next.js | In development |
 | **Additional Assets** | Expanded support for Stellar-based tokens beyond XLM and USDC | Planned |
 
 ---
 
 ## Getting Help
 
-- **Issues:** [GitHub Issues](https://github.com/bridgelet-org/bridgelet/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/bridgelet-org/bridgelet/discussions)
+- **Issues:** [GitHub Issues](https://github.com/purpose-xyz/purpose-xyz-bridgelet/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/purpose-xyz/purpose-xyz-bridgelet/discussions)
 
 ---
 

@@ -22,7 +22,7 @@
  *   and surfaces as the generic error banner.
  */
 
-import { test, expect } from '../fixtures/bridgelet';
+import { test, expect } from '../purpose-xyz/purpose-xyz-bridgelet';
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 

@@ -1,5 +1,5 @@
 {
-  "name": "bridgelet",
+  "name": "purpose-xyz-bridgelet",
   "version": "1.0.0",
   "description": "**Ephemeral accounts for onboarding non-crypto users into Stellar**",
   "main": "index.js",
@@ -12,15 +12,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/okekefrancis112/bridgelet.git"
+    "url": "git+https://github.com/okekefrancis112/purpose-xyz-bridgelet.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC", 
   "bugs": {
-    "url": "https://github.com/okekefrancis112/bridgelet/issues"
+    "url": "https://github.com/purpose-xyz/purpose-xyz-bridgelet/issues"
   },
-  "homepage": "https://github.com/okekefrancis112/bridgelet#readme",
+  "homepage": "https://github.com/purpose-xyz/purpose-xyz-bridgelet#readme",
   "dependencies": {
     "puppeteer": "^24.36.0"
   }

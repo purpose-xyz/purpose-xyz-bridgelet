@@ -1,11 +1,11 @@
-# Bridgelet Analytics & Product Event Tracking Specification
+# purpose-xyz-bridgelet Analytics & Product Event Tracking Specification
 
 **Version:** 1.0
 **Status:** Draft
 **Created:** March 2026
 **Based On:** `bridgelet-frd-ui-ux.md`, `ROADMAP.md`, `FRONTEND_TECHNICAL_SPEC.md`
 
-> **Implementation status:** Implementation compliance has **not** been verified. Treat this document as the intended design for Bridgelet's analytics instrumentation, not as a source of truth.
+> **Implementation status:** Implementation compliance has **not** been verified. Treat this document as the intended design for purpose-xyz-bridgelet's analytics instrumentation, not as a source of truth.
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## 1. Overview
 
-This document defines the analytics and product event tracking specification for Bridgelet, a crypto onboarding solution that allows senders to create claimable crypto links for recipients who do not yet have wallets.
+This document defines the analytics and product event tracking specification for purpose-xyz-bridgelet, a crypto onboarding solution that allows senders to create claimable crypto links for recipients who do not yet have wallets.
 
 The purpose of this spec is to:
 - Define every trackable user interaction across both journeys
@@ -174,7 +174,7 @@ Events are listed in chronological order through the sender flow.
 
 #### `Page Viewed`
 
-Fired when the Bridgelet homepage loads on web or a top-level screen is shown in a native app.
+Fired when the purpose-xyz-bridgelet homepage loads on web or a top-level screen is shown in a native app.
 
 | Property | Type | Value / Description |
 |----------|------|---------------------|
@@ -726,7 +726,7 @@ Fired whenever an error state screen or inline error is shown to the user.
 | `already_claimed` | Token is valid but funds were already swept |
 | `invalid_wallet_address` | Wallet address fails validation |
 | `transaction_failed` | Stellar transaction rejected |
-| `network_unavailable` | Cannot reach Stellar network or Bridgelet API |
+| `network_unavailable` | Cannot reach Stellar network or purpose-xyz-bridgelet API |
 | `wallet_connection_failed` | Sender's wallet refused connection |
 | `unknown` | Unclassified error |
 
@@ -1120,7 +1120,7 @@ Use the stable claim/account identity to correlate both records. For `sweep.comp
 
 ### 9.5 Do Not Track
 
-Respect browser-level `DNT` headers. If `DNT: 1`, suppress all analytics events. This is especially important for the recipient flow, where the user may not have any prior relationship with Bridgelet.
+Respect browser-level `DNT` headers. If `DNT: 1`, suppress all analytics events. This is especially important for the recipient flow, where the user may not have any prior relationship with purpose-xyz-bridgelet.
 
 > **Implementation status:** Implemented in `frontend/lib/analytics.ts`. The shared `track()` path checks `isDoNotTrackEnabled()` before building the payload or generating identifiers, so a visitor who opts out emits no analytics event and gets no new stored tracking ID. Detection covers `navigator.doNotTrack`, `navigator.msDoNotTrack`, and `window.doNotTrack`, accepting both string and numeric `1` values. DNT is a supplementary signal only: §9.6 describes the prior-consent gate that is required in addition to it.
 
@@ -1128,7 +1128,7 @@ Respect browser-level `DNT` headers. If `DNT: 1`, suppress all analytics events.
 
 #### Applicable requirements
 
-Bridgelet is a wallet-connected product. A Stellar public key is pseudonymous personal data when it can be linked to an on-chain account (see `docs/localstorage-data-exposure-audit.md` item 10), and analytics payloads also carry a persistent `anonymous_id`, a `user_agent` fingerprint and a `claim_id` that authorises a sweep. This is personal-data processing, not anonymous telemetry.
+purpose-xyz-bridgelet is a wallet-connected product. A Stellar public key is pseudonymous personal data when it can be linked to an on-chain account (see `docs/localstorage-data-exposure-audit.md` item 10), and analytics payloads also carry a persistent `anonymous_id`, a `user_agent` fingerprint and a `claim_id` that authorises a sweep. This is personal-data processing, not anonymous telemetry.
 
 - **GDPR:** processing needs a lawful basis; for optional product analytics the defensible basis is consent (Art. 6(1)(a)). Consent must be freely given, specific, informed and unambiguous, and must be as easy to withdraw as to give (Art. 7).
 - **ePrivacy Directive Art. 5(3) / UK PECR:** storing or reading information on a visitor's device (`localStorage` identifiers) and loading a third-party analytics script needs prior consent unless strictly necessary. Analytics is not strictly necessary to send or claim a payment.
@@ -1138,7 +1138,7 @@ Applying opt-in globally (not only to detected EU visitors) is the conservative 
 
 #### Implementation
 
-- `frontend/lib/analytics-consent.ts` owns the decision (`unset` / `granted` / `denied`). The default is `unset`, which means tracking is **off**. The choice is stored in `localStorage` under `bridgelet_analytics_consent`, cached for the page session, mirrored across tabs via the `storage` event, and broadcast on `window` as `bridgelet:analytics-consent-change`.
+- `frontend/lib/analytics-consent.ts` owns the decision (`unset` / `granted` / `denied`). The default is `unset`, which means tracking is **off**. The choice is stored in `localStorage` under `bridgelet_analytics_consent`, cached for the page session, mirrored across tabs via the `storage` event, and broadcast on `window` as `purpose-xyz-bridgelet:analytics-consent-change`.
 - `track()` checks `hasAnalyticsConsent()` **first**, before DNT, deduplication, payload construction and `getAnonymousId()` / `getSessionId()`. No decision means no event and no identifier is minted.
 - `frontend/components/analytics-consent-banner.tsx` asks on first contact with equally prominent Accept and Reject actions and a link to this document. `frontend/components/analytics-consent-settings.tsx` in the footer reopens the decision, so withdrawal is as easy as opting in.
 - `frontend/components/plausible-script.tsx` injects the third-party script only after a grant; a later grant loads it without a reload.
@@ -1146,5 +1146,5 @@ Applying opt-in globally (not only to detected EU visitors) is the conservative 
 
 ---
 
-*Document version 1.0: Analytics & Product Event Tracking Specification for Bridgelet*
+*Document version 1.0: Analytics & Product Event Tracking Specification for purpose-xyz-bridgelet*
 *Author: See git history*

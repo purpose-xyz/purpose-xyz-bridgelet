@@ -1,6 +1,6 @@
-# Contributing to Bridgelet
+# Contributing to purpose-xyz-bridgelet
 
-Thanks for helping improve Bridgelet! Please read this guide before opening an issue or pull request.
+Thanks for helping improve purpose-xyz-bridgelet! Please read this guide before opening an issue or pull request.
 
 ## Ground Rules
 

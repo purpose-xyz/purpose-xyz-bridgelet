@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Bridgelet frontend SDK provides a client-side abstraction over the Bridgelet API. It exposes account creation, account transaction preparation, account lookup, claim verification, claim redemption, health checks, and request cancellation.
+The purpose-xyz-bridgelet frontend SDK provides a client-side abstraction over the purpose-xyz-bridgelet API. It exposes account creation, account transaction preparation, account lookup, claim verification, claim redemption, health checks, and request cancellation.
 
 The primary client is `BridgeletClient`, available from:
 
@@ -16,7 +16,7 @@ Convenience functions are also exported from:
 import {
   createEphemeralAccount,
   redeemClaim,
-} from '@/lib/bridgelet';
+} from '@/purpose-xyz/purpose-xyz-bridgelet';
 ```
 
 The frontend SDK handles request configuration, JSON serialization, timeouts, retries, rate-limit responses, API errors, and request cancellation.
@@ -27,7 +27,7 @@ The frontend SDK handles request configuration, JSON serialization, timeouts, re
 
 ### `new BridgeletClient(options?)`
 
-Creates a Bridgelet API client.
+Creates a purpose-xyz-bridgelet API client.
 
 #### Parameters
 
@@ -75,7 +75,7 @@ const client = new BridgeletClient({
 
 ## `createAccount(data)`
 
-Creates an ephemeral Bridgelet account.
+Creates an ephemeral purpose-xyz-bridgelet account.
 
 ```ts
 createAccount(
@@ -317,7 +317,7 @@ This can be useful when a component unmounts or when the application needs to ca
 
 ## `healthCheck()`
 
-Checks whether the Bridgelet API is reachable and responding successfully.
+Checks whether the purpose-xyz-bridgelet API is reachable and responding successfully.
 
 ```ts
 healthCheck(): Promise<boolean>
@@ -340,7 +340,7 @@ The health check uses a fixed 5-second timeout.
 const healthy = await client.healthCheck();
 
 if (!healthy) {
-  console.log('Bridgelet API is unavailable');
+  console.log('purpose-xyz-bridgelet API is unavailable');
 }
 ```
 
@@ -640,7 +640,7 @@ This document describes the public frontend SDK wrapper implemented in:
 
 ```text
 frontend/lib/create-bridgelet-client.ts
-frontend/lib/bridgelet.ts
+frontend/lib/purpose-xyz-bridgelet.ts
 ```
 
 When the wrapper's public methods, parameters, return types, error classes, or retry behavior change, this reference must be updated in the same change.

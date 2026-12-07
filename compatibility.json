@@ -1,7 +1,7 @@
 {
   "$comment": "Machine-readable source of truth for cross-repo version compatibility. Read by .github/workflows/compatibility.yml (to pin the bridgelet-sdk checkout) and by scripts/check-compatibility-doc.mjs (to gate `release-it` on docs/compatibility.md being up to date). See docs/compatibility.md for the human-readable matrix and update process.",
   "frontend": {
-    "repo": "bridgelet-org/bridgelet",
+    "repo": "purpose-xyz/purpose-xyz-bridgelet",
     "version": "1.0.0"
   },
   "verified": {

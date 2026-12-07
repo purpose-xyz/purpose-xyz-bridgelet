@@ -31,8 +31,8 @@
 // API Base URLs
 const API_CONFIG = {
   development: 'http://localhost:3000',
-  testnet: 'https://testnet-api.bridgelet.io',
-  production: 'https://api.bridgelet.io'
+  testnet: 'https://testnet-api.purpose-xyz-bridgelet.io',
+  production: 'https://api.purpose-xyz-bridgelet.io'
 };
 
 // Stellar Network Configuration
@@ -85,7 +85,7 @@ Authorization: Bearer {wallet_signature_token}
 {
   "accountId": "550e8400-e29b-41d4-a716-446655440000",
   "publicKey": "GEPHEMERAL7XXYYZZ...",
-  "claimUrl": "https://claim.bridgelet.io/c/eyJhbGc...",
+  "claimUrl": "https://claim.purpose-xyz-bridgelet.io/c/eyJhbGc...",
   "claimToken": "eyJhbGc...",
   "txHash": "a1b2c3d4e5f6...",
   "amount": "100",
@@ -125,7 +125,7 @@ Authorization: Bearer {wallet_signature_token}
   "amount": "100",
   "asset": "USDC",
   "status": "unclaimed",
-  "claimUrl": "https://claim.bridgelet.io/c/eyJhbGc...",
+  "claimUrl": "https://claim.purpose-xyz-bridgelet.io/c/eyJhbGc...",
   "expiresAt": "2025-03-15T12:00:00Z",
   "createdAt": "2025-02-12T12:00:00Z",
   "claimedAt": null,
@@ -291,13 +291,13 @@ GET /api/assets
       "code": "XLM",
       "issuer": "native",
       "name": "Stellar Lumens",
-      "icon": "https://cdn.bridgelet.io/assets/xlm.svg"
+      "icon": "https://cdn.purpose-xyz-bridgelet.io/assets/xlm.svg"
     },
     {
       "code": "USDC",
       "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
       "name": "USD Coin",
-      "icon": "https://cdn.bridgelet.io/assets/usdc.svg"
+      "icon": "https://cdn.purpose-xyz-bridgelet.io/assets/usdc.svg"
     }
   ]
 }
@@ -383,7 +383,7 @@ X-RateLimit-Reset: 1709308800
 
 ### Overview
 
-Bridgelet uses wallet-based authentication for senders. Recipients do not need authentication (stateless claim process).
+purpose-xyz-bridgelet uses wallet-based authentication for senders. Recipients do not need authentication (stateless claim process).
 
 ### Sender Authentication Flow
 
@@ -642,10 +642,10 @@ import { StellarWallet } from '@stellar/walletconnect';
 const walletConnect = new StellarWallet({
   projectId: 'YOUR_WALLETCONNECT_PROJECT_ID',
   metadata: {
-    name: 'Bridgelet',
+    name: 'purpose-xyz-bridgelet',
     description: 'Crypto payments for everyone',
-    url: 'https://bridgelet.io',
-    icons: ['https://bridgelet.io/icon.png']
+    url: 'https://purpose-xyz-bridgelet.io',
+    icons: ['https://purpose-xyz-bridgelet.io/icon.png']
   }
 });
 ```
@@ -1009,7 +1009,7 @@ async function claimFunds(claimToken: string, destinationAddress: string) {
 
 ```typescript
 // WebSocket connection (Phase 2)
-const ws = new WebSocket('wss://api.bridgelet.io/ws');
+const ws = new WebSocket('wss://api.purpose-xyz-bridgelet.io/ws');
 
 ws.onopen = () => {
   ws.send(JSON.stringify({
@@ -1061,7 +1061,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 **Extract Token from URL:**
 
 ```typescript
-// URL: https://claim.bridgelet.io/c/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+// URL: https://claim.purpose-xyz-bridgelet.io/c/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 
 function extractClaimToken(): string | null {
   const path = window.location.pathname;
@@ -1892,23 +1892,23 @@ REACT_APP_CLAIM_BASE_URL=http://localhost:3001
 
 # .env.testnet
 REACT_APP_ENV=testnet
-REACT_APP_API_URL=https://testnet-api.bridgelet.io
+REACT_APP_API_URL=https://testnet-api.purpose-xyz-bridgelet.io
 REACT_APP_STELLAR_NETWORK=testnet
 REACT_APP_HORIZON_URL=https://horizon-testnet.stellar.org
 REACT_APP_SOROBAN_RPC_URL=https://soroban-testnet.stellar.org
 REACT_APP_NETWORK_PASSPHRASE=Test SDF Network ; September 2015
 REACT_APP_WALLETCONNECT_PROJECT_ID=your_project_id_here
-REACT_APP_CLAIM_BASE_URL=https://claim-testnet.bridgelet.io
+REACT_APP_CLAIM_BASE_URL=https://claim-testnet.purpose-xyz-bridgelet.io
 
 # .env.production
 REACT_APP_ENV=production
-REACT_APP_API_URL=https://api.bridgelet.io
+REACT_APP_API_URL=https://api.purpose-xyz-bridgelet.io
 REACT_APP_STELLAR_NETWORK=mainnet
 REACT_APP_HORIZON_URL=https://horizon.stellar.org
 REACT_APP_SOROBAN_RPC_URL=https://soroban-mainnet.stellar.org
 REACT_APP_NETWORK_PASSPHRASE=Public Global Stellar Network ; September 2015
 REACT_APP_WALLETCONNECT_PROJECT_ID=your_project_id_here
-REACT_APP_CLAIM_BASE_URL=https://claim.bridgelet.io
+REACT_APP_CLAIM_BASE_URL=https://claim.purpose-xyz-bridgelet.io
 ```
 
 ### Configuration Module
@@ -2020,10 +2020,10 @@ fetch('/api/accounts', {
 <!-- In index.html -->
 <meta http-equiv="Content-Security-Policy"
       content="default-src 'self';
-               script-src 'self' 'unsafe-inline' https://cdn.bridgelet.io;
+               script-src 'self' 'unsafe-inline' https://cdn.purpose-xyz-bridgelet.io;
                style-src 'self' 'unsafe-inline';
                img-src 'self' data: https:;
-               connect-src 'self' https://api.bridgelet.io https://horizon-testnet.stellar.org;">
+               connect-src 'self' https://api.purpose-xyz-bridgelet.io https://horizon-testnet.stellar.org;">
 ```
 
 ### Secure Storage
@@ -2365,9 +2365,9 @@ For Frontend Developers Starting Development:
 ### Questions or Clarifications?
 
 Contact the team:
-- **Backend Integration:** [backend-team@bridgelet.io](mailto:backend-team@bridgelet.io)
-- **Wallet Integration:** [wallet-team@bridgelet.io](mailto:wallet-team@bridgelet.io)
-- **Security:** [security@bridgelet.io](mailto:security@bridgelet.io)
+- **Backend Integration:** [backend-team@purpose-xyz-bridgelet.io](mailto:backend-team@purpose-xyz-bridgelet.io)
+- **Wallet Integration:** [wallet-team@purpose-xyz-bridgelet.io](mailto:wallet-team@purpose-xyz-bridgelet.io)
+- **Security:** [security@purpose-xyz-bridgelet.io](mailto:security@purpose-xyz-bridgelet.io)
 
 ---
 

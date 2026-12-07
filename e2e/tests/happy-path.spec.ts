@@ -22,7 +22,7 @@
  * See e2e/README.md for full setup instructions.
  */
 
-import { test, expect, press } from '../fixtures/bridgelet';
+import { test, expect, press } from '../purpose-xyz/purpose-xyz-bridgelet';
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 
@@ -41,7 +41,7 @@ test.describe('Send → Claim → Sweep (happy path)', () => {
     await sendPage.connectWallet();
 
     await sendPage.fillDetails({
-      email: 'recipient@e2e-test.bridgelet.app',
+      email: 'recipient@e2e-test.purpose-xyz-bridgelet.app',
       amount: '10',
       memo: 'E2E integration test',
     });

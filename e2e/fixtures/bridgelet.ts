@@ -1,5 +1,5 @@
 /**
- * Shared Playwright test fixtures for the Bridgelet e2e harness.
+ * Shared Playwright test fixtures for the purpose-xyz-bridgelet e2e harness.
  *
  * ## How mocking works
  *
@@ -254,7 +254,7 @@ export class SendFlowPage {
   }
 
   async fillDetails(opts: { email?: string; amount?: string; memo?: string } = {}): Promise<void> {
-    const { email = 'e2e-test@bridgelet.app', amount = '10', memo = 'E2E test payment' } = opts;
+    const { email = 'e2e-test@purpose-xyz-bridgelet.app', amount = '10', memo = 'E2E test payment' } = opts;
 
     // Step 2 is expiry: accept the default (24 h) and continue.
     await press(this.page, this.page.getByRole('button', { name: /continue/i }));

@@ -1,10 +1,10 @@
-# Bridgelet Code of Conduct
+# purpose-xyz-bridgelet Code of Conduct
 
-This Code of Conduct is adapted from the Contributor Covenant 2.1 and reflects the expectations of the Bridgelet community.
+This Code of Conduct is adapted from the Contributor Covenant 2.1 and reflects the expectations of the purpose-xyz-bridgelet community.
 
 ## Our Pledge
 
-We pledge to make participation in the Bridgelet community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+We pledge to make participation in the purpose-xyz-bridgelet community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
 ## Our Standards
 
@@ -24,7 +24,7 @@ We pledge to make participation in the Bridgelet community a harassment-free exp
 
 ## Scope
 
-This Code applies within all Bridgelet community spaces (repositories, discussions, issues, pull requests, documentation, and events) and when an individual is officially representing the community in public spaces.
+This Code applies within all purpose-xyz-bridgelet community spaces (repositories, discussions, issues, pull requests, documentation, and events) and when an individual is officially representing the community in public spaces.
 
 ## Enforcement Responsibilities
 

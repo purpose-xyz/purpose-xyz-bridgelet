@@ -1,5 +1,5 @@
 /**
- * Playwright configuration for the Bridgelet end-to-end integration test harness.
+ * Playwright configuration for the purpose-xyz-bridgelet end-to-end integration test harness.
  *
  * These tests exercise the full user journey (create ephemeral account →
  * receive payment → claim funds) across the frontend (this repo), the

@@ -223,7 +223,7 @@ This is not a frontend-only change, and pretending otherwise would be the easy
 mistake:
 
 - `Payment Created` / `Payment Creation Failed` are caused by the
-  `createEphemeralAccount()` call in `lib/bridgelet.ts`: the context would ride
+  `createEphemeralAccount()` call in `lib/purpose-xyz-bridgelet.ts`: the context would ride
   on that request, so `bridgelet-sdk` has to read it and re-emit.
 - `Claim Verified` is caused by `loadClaimView()` in `lib/claim-view.ts`.
 - `Claim Succeeded` / `Claim Failed` are caused by `submitClaimWithRetry()` and

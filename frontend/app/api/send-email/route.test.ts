@@ -34,7 +34,7 @@ describe('POST /api/send-email (#763)', () => {
   beforeEach(() => {
     sendMock.mockReset();
     vi.stubEnv('RESEND_API_KEY', 'test-key');
-    vi.stubEnv('EMAIL_FROM', 'Bridgelet <no-reply@example.com>');
+    vi.stubEnv('EMAIL_FROM', 'purpose-xyz-bridgelet <no-reply@example.com>');
     vi.stubEnv('NEXT_PUBLIC_APP_URL', APP_ORIGIN);
     delete process.env['EMAIL_TO'];
     delete process.env['EMAIL_REPLY_TO'];
@@ -65,8 +65,8 @@ describe('POST /api/send-email (#763)', () => {
     expect(sendMock).toHaveBeenCalledWith(
       expect.objectContaining({
         to: 'recipient@example.com',
-        from: 'Bridgelet <no-reply@example.com>',
-        subject: "You've received a payment via Bridgelet",
+        from: 'purpose-xyz-bridgelet <no-reply@example.com>',
+        subject: "You've received a payment via purpose-xyz-bridgelet",
         html: expect.stringContaining(VALID_CLAIM_URL),
         text: expect.stringContaining(VALID_CLAIM_URL),
       }),
@@ -88,8 +88,8 @@ describe('POST /api/send-email (#763)', () => {
 
     const [args] = sendMock.mock.calls[0] ?? [];
     const sent = args as { to: string; from: string; subject: string; html: string };
-    expect(sent.from).toBe('Bridgelet <no-reply@example.com>');
-    expect(sent.subject).toBe("You've received a payment via Bridgelet");
+    expect(sent.from).toBe('purpose-xyz-bridgelet <no-reply@example.com>');
+    expect(sent.subject).toBe("You've received a payment via purpose-xyz-bridgelet");
     expect(sent.html).not.toContain('Injected body');
     expect(sent.to).toBe('recipient@example.com');
   });
@@ -117,12 +117,12 @@ describe('POST /api/send-email (#763)', () => {
 
   it('accepts a claim link using the resolved Vercel fallback URL', async () => {
     vi.stubEnv('NEXT_PUBLIC_APP_URL', '');
-    vi.stubEnv('VERCEL_PROJECT_PRODUCTION_URL', 'bridgelet.vercel.app');
+    vi.stubEnv('VERCEL_PROJECT_PRODUCTION_URL', 'purpose-xyz-bridgelet.vercel.app');
     sendMock.mockResolvedValue({ data: { id: 'email_vercel' }, error: null });
 
     const res = await POST(
       makeRequest({
-        claimUrl: 'https://bridgelet.vercel.app/claim/abc123',
+        claimUrl: 'https://purpose-xyz-bridgelet.vercel.app/claim/abc123',
         recipientEmail: 'recipient@example.com',
       }),
     );

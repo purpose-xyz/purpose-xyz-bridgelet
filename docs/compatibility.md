@@ -1,13 +1,13 @@
 # Cross-Repo Compatibility Matrix
 
-Bridgelet is split across three independently versioned and independently
+purpose-xyz-bridgelet is split across three independently versioned and independently
 released repositories:
 
 | Repo | Role |
 |---|---|
 | [`bridgelet-core`](https://github.com/bridgelet-org/bridgelet-core) | Soroban smart contracts (on-chain account restrictions) |
 | [`bridgelet-sdk`](https://github.com/bridgelet-org/bridgelet-sdk) | Backend API (NestJS) that the frontend talks to and that calls `bridgelet-core` |
-| `bridgelet` (this repo) | Reference Next.js frontend + docs |
+| `purpose-xyz-bridgelet` (this repo) | Reference Next.js frontend + docs |
 
 Because each repo ships on its own cadence, a given frontend release only
 behaves correctly against specific `bridgelet-sdk` (and, transitively,
@@ -18,7 +18,7 @@ been exercised together, so nobody has to guess or find out in production.
 
 ## Matrix
 
-| `bridgelet` (this repo) | `bridgelet-sdk` | `bridgelet-core` | Status | Verified |
+| `purpose-xyz-bridgelet` (this repo) | `bridgelet-sdk` | `bridgelet-core` | Status | Verified |
 |---|---|---|---|---|
 | `main` (unreleased, root `package.json` `1.0.0`) | `main` @ [`42e3cde`](https://github.com/bridgelet-org/bridgelet-sdk/commit/42e3cdef4b2edca4134e4a7f9f977749c53a54db) (`0.0.1`) | `main` @ [`47bb675`](https://github.com/bridgelet-org/bridgelet-core/commit/47bb6751b0e989bbcdf3cb6efda92679b7b6d983) | 🟡 Pinned, not yet CI-verified | N/A |
 
@@ -67,7 +67,7 @@ read:
 
 Do this whenever `bridgelet-sdk` or `bridgelet-core` cuts a release you
 want the frontend verified against, and always as part of cutting a new
-`bridgelet` release:
+`purpose-xyz-bridgelet` release:
 
 1. Update `compatibility.json`:
    - Bump `frontend.version` to the version about to be released (must

@@ -1,8 +1,8 @@
-Bridgelet - Functional Requirements Document (FRD) for UI/UX Design.
+purpose-xyz-bridgelet - Functional Requirements Document (FRD) for UI/UX Design.
 
 1. Product Overview
 
-What is Bridgelet? A crypto onboarding solution that lets anyone send cryptocurrency to recipients who don't have wallets yet. Think "Venmo request" but for crypto - send first, recipient claims later. Core Value Proposition: • Sender doesn't need recipient's wallet address upfront • Recipient gets crypto with one click (no app downloads, no seed phrases) • Works with any Stellar-based asset (XLM, USDC, etc.)
+What is purpose-xyz-bridgelet? A crypto onboarding solution that lets anyone send cryptocurrency to recipients who don't have wallets yet. Think "Venmo request" but for crypto - send first, recipient claims later. Core Value Proposition: • Sender doesn't need recipient's wallet address upfront • Recipient gets crypto with one click (no app downloads, no seed phrases) • Works with any Stellar-based asset (XLM, USDC, etc.)
 
 2. User Personas
 
@@ -16,20 +16,20 @@ Persona B: The Recipient (Bob)
 
 Journey 1: SENDER CREATES A CLAIM (Alice)
 
-Entry Point: Alice visits bridgelet.io or uses an integrated app Steps:
+Entry Point: Alice visits purpose-xyz-bridgelet.io or uses an integrated app Steps:
 
 Specify Amount & Asset o Input: Amount (e.g., "50") o Select: Asset (XLM, USDC, etc.) o Optional: Add a message/note ("Happy Birthday!")
 Set Expiration (optional) o Default: 30 days o Can customize: 1 day, 7 days, 30 days, never
 Confirm & Pay o Review summary o Connect wallet (if not already) o Authorize transaction to fund ephemeral account o Wait for blockchain confirmation (~5 seconds)
 Get Shareable Link o Success screen shows:  ✅ "Payment created!"
- Claim link: https://claim.bridgelet.io/c/abc123xyz  QR code  Share buttons (SMS, Email, WhatsApp, Copy) o Additional info displayed:  Amount & asset  Expiry date  Status: "Waiting to be claimed"
+ Claim link: https://claim.purpose-xyz-bridgelet.io/c/abc123xyz  QR code  Share buttons (SMS, Email, WhatsApp, Copy) o Additional info displayed:  Amount & asset  Expiry date  Status: "Waiting to be claimed"
 
 **Optional: Track Status **
 o Dashboard shows all sent claims o Status indicators: Unclaimed, Claimed, Expired o Can cancel/reclaim if unclaimed and expired
 
 Journey 2: RECIPIENT CLAIMS FUNDS (Bob)
 
-Entry Point: Bob receives link via SMS/Email/etc. Steps: 1. Land on Claim Page o URL: https://claim.bridgelet.io/c/abc123xyz o Page loads and automatically verifies token o Shows claim details:  Amount: "50 USDC"  From: "Alice" (if sender added name) or "Someone"  Message: "Happy Birthday!" (if included)  Expires: "in 29 days" o Clear CTA: "Claim Your Funds"
+Entry Point: Bob receives link via SMS/Email/etc. Steps: 1. Land on Claim Page o URL: https://claim.purpose-xyz-bridgelet.io/c/abc123xyz o Page loads and automatically verifies token o Shows claim details:  Amount: "50 USDC"  From: "Alice" (if sender added name) or "Someone"  Message: "Happy Birthday!" (if included)  Expires: "in 29 days" o Clear CTA: "Claim Your Funds"
 
 2. Enter Destination Wallet
 
@@ -60,7 +60,7 @@ Screen: Payment Success Purpose: Provide shareable claim link Layout: Success Me
 
 Your 50 USDC is ready to be claimed Claim Link Section: Share this link with your recipient:
 
-[https://claim.bridgelet.io/c/abc123xyz] [Copy Link Button]
+[https://claim.purpose-xyz-bridgelet.io/c/abc123xyz] [Copy Link Button]
 
 Or share via: [📱 SMS] [📧 Email] [💬 WhatsApp] [QR Code] Payment Details: Amount: 50 USDC Status: ⏳ Unclaimed Expires: March 15, 2026 (29 days) Transaction: [View on Stellar Explorer →] Actions: • "Track Status" → Goes to sender dashboard • "Send Another" → Returns to create form • "Done" → Returns to homepage
 
@@ -68,13 +68,13 @@ Screen: Sender Dashboard Purpose: Track all sent claims Layout: Header: • "You
 
 Amount: 50 USDC To: Alice Message: "Happy Birthday!" Status: ⏳ Unclaimed
 
-Claim Link: [Copy] https://claim.bridgelet.io/c/abc123xyz
+Claim Link: [Copy] https://claim.purpose-xyz-bridgelet.io/c/abc123xyz
 
 Created: Feb 12, 2026, 3:45 PM Expires: Mar 15, 2026, 3:45 PM
 
 Actions: [Reclaim Funds] (only if unclaimed + expired) [Cancel Payment] (only if unclaimed)
 
-4.2 RECIPIENT FLOW Screen: Claim Landing Page Purpose: Recipient's entry point via shared link URL Pattern: https://claim.bridgelet.io/c/{token} Loading State (First 1-2 seconds): Verifying claim... [Spinner] Valid Claim - Main Content: Header: 🎉 You've Received Crypto!
+4.2 RECIPIENT FLOW Screen: Claim Landing Page Purpose: Recipient's entry point via shared link URL Pattern: https://claim.purpose-xyz-bridgelet.io/c/{token} Loading State (First 1-2 seconds): Verifying claim... [Spinner] Valid Claim - Main Content: Header: 🎉 You've Received Crypto!
 
 From: Alice Message: "Happy Birthday! 🎂" Amount Display (Large, Prominent): 50 USDC ≈ $50.00 USD Claim Details: Expires: March 15, 2026 (29 days left) Network: Stellar Call-to-Action: [Claim Your Funds] (Big, primary button) Helper Links: Don't have a wallet? [Get one here →] Need help? [Support →]
 
@@ -215,4 +215,4 @@ Document Version: 1.0
 Last Updated: February 2026 
 Author: [phertyameen](https://github.com/phertyameen)
 Updated by: [Ummi-001](https://github.com/Ummi-001)
-Associated Pr: [#25](https://github.com/bridgelet-org/bridgelet/pull/25)
+Associated Pr: [#25](https://github.com/purpose-xyz/purpose-xyz-bridgelet/pull/25)

@@ -1,6 +1,6 @@
 # Multi-Chain Support Evaluation
 
-This document evaluates the necessary changes to support multiple chains (e.g., Ethereum, Solana, Base) in the Bridgelet application, specifically focusing on the Send and Claim flows.
+This document evaluates the necessary changes to support multiple chains (e.g., Ethereum, Solana, Base) in the purpose-xyz-bridgelet application, specifically focusing on the Send and Claim flows.
 
 ## 1. Send Flow Changes
 

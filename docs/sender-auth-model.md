@@ -17,13 +17,13 @@
 1. The `/send` page renders a `WalletConnect` component (`frontend/components/wallet-connect.tsx`).
 2. The user clicks **Connect Freighter Wallet**: this opens the Freighter extension popup.
 3. On approval, the sender's Stellar public key is returned.
-4. When the sender creates a payment intent, the Bridgelet SDK signs the transaction with the connected key, which serves as the auth proof; no JWT is issued or stored.
+4. When the sender creates a payment intent, the purpose-xyz-bridgelet SDK signs the transaction with the connected key, which serves as the auth proof; no JWT is issued or stored.
 
 ## Security Notes
 
 - No session token or JWT is created. Wallet ownership is proven at transaction-signing time.
 - LOBSTR (mobile wallet) is supported via a paste-your-public-key fallback already wired in `lib/wallet.ts`.
-- For server-side / org integrations that call the Bridgelet API from a backend, an env-level API key (Option A) remains viable. That flow should be documented separately in an integration guide.
+- For server-side / org integrations that call the purpose-xyz-bridgelet API from a backend, an env-level API key (Option A) remains viable. That flow should be documented separately in an integration guide.
 
 ## Files Changed
 

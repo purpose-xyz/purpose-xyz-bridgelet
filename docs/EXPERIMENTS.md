@@ -1,6 +1,6 @@
-# Bridgelet Frontend Experiments
+# purpose-xyz-bridgelet Frontend Experiments
 
-This document records experimental features built for the Bridgelet reference UI.
+This document records experimental features built for the purpose-xyz-bridgelet reference UI.
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 title: Use Cases
-description: Real-world Bridgelet use cases with concrete, runnable code samples
+description: Real-world purpose-xyz-bridgelet use cases with concrete, runnable code samples
 ---
 
-# Bridgelet Use Cases
+# purpose-xyz-bridgelet Use Cases
 
 **Version:** 1.1 (MVP)  
 **Status:** Draft, MVP Phase
 **Last Updated:** August 2026  
-**Derived from:** January 2025 Bridgelet use-cases narrative (original PDF retired)
+**Derived from:** January 2025 purpose-xyz-bridgelet use-cases narrative (original PDF retired)
 
 **Audience:** Product managers, business developers, and implementers.
 
 ## Overview
 
-Bridgelet solves a fundamental problem: **how to send crypto payments to people
+purpose-xyz-bridgelet solves a fundamental problem: **how to send crypto payments to people
 who don't have wallets yet**. A sender funds a one-time claimable payment link
 backed by an ephemeral Stellar account; the recipient opens the link, connects
 (or creates) a wallet, and the funds are swept to them instantly.
 
-All successful Bridgelet use cases share these traits:
+All successful purpose-xyz-bridgelet use cases share these traits:
 
 - Recipients lack crypto wallets
 - Payments are one-time or infrequent
@@ -64,10 +64,10 @@ one.
 
 ### Shared helper
 
-Every sample below imports this small client (save it as `bridgelet.ts`):
+Every sample below imports this small client (save it as `purpose-xyz-bridgelet.ts`):
 
 ```ts
-// bridgelet.ts: shared helpers for the samples in this document
+// purpose-xyz-bridgelet.ts: shared helpers for the samples in this document
 const API_BASE = process.env.BRIDGELET_API_URL ?? 'http://localhost:4000';
 const API_KEY = process.env.BRIDGELET_API_KEY ?? '';
 
@@ -155,14 +155,14 @@ export async function notifyRecipient(phoneOrEmail: string, claimUrl: string): P
 
 **Scenario:** A construction company employs day laborers, most of whom have no
 bank account. Paying in cash is slow, risky, and expensive; mobile money fees
-eat 2–5% of wages. With Bridgelet the employer creates one ephemeral account per
+eat 2–5% of wages. With purpose-xyz-bridgelet the employer creates one ephemeral account per
 worker at the end of the month, each worker receives an SMS with a claim link,
 and funds are swept to their wallet (or a newly created one) within minutes.
 
 **Runnable sample (batch payroll):**
 
 ```ts
-import { createEphemeralAccount, notifyRecipient, type CreateAccountInput } from './bridgelet';
+import { createEphemeralAccount, notifyRecipient, type CreateAccountInput } from 'purpose-xyz/purpose-xyz-bridgelet';
 
 // One row per worker: phone number, amount, optional reference.
 const payroll: Array<{ phone: string; amount: string; workerId: string }> = [
@@ -208,14 +208,14 @@ return to `recovery_address`, so payroll reconciles automatically.
 
 **Scenario:** An NGO needs to distribute emergency aid to 10,000 families after
 a disaster. Banking infrastructure may be destroyed, recipients are scattered,
-and cash distribution is dangerous. Bridgelet lets the NGO create thousands of
+and cash distribution is dangerous. purpose-xyz-bridgelet lets the NGO create thousands of
 ephemeral accounts in minutes, notify recipients by SMS, and publish a fully
 verifiable on-chain audit trail for donors.
 
 **Runnable sample (batch aid distribution with long expiry and reminders):**
 
 ```ts
-import { createEphemeralAccount, getAccount, notifyRecipient } from './bridgelet';
+import { createEphemeralAccount, getAccount, notifyRecipient } from 'purpose-xyz/purpose-xyz-bridgelet';
 
 const recipients: Array<{ phone: string; amount: string; familyId: string }> = [
   { phone: '+256701234567', amount: '200.00', familyId: 'F-0001' },
@@ -263,14 +263,14 @@ a trusted intermediary.
 ## Use Case 3: Cross-Border Remittances
 
 **Scenario:** A migrant worker sends money home monthly. Traditional remittance
-channels charge 3–7% plus forex markup and can take days. With Bridgelet the
+channels charge 3–7% plus forex markup and can take days. With purpose-xyz-bridgelet the
 sender's app creates an ephemeral account and SMSes a claim link; the recipient
 claims in minutes for a fraction of a cent in network fees.
 
 **Runnable sample (single remittance):**
 
 ```ts
-import { createEphemeralAccount, notifyRecipient } from './bridgelet';
+import { createEphemeralAccount, notifyRecipient } from 'purpose-xyz/purpose-xyz-bridgelet';
 
 async function sendRemittance(opts: { toPhone: string; amountUsd: string; senderRef: string }) {
   const account = await createEphemeralAccount({
@@ -301,13 +301,13 @@ through partner exchanges or bank deposit rails.
 
 **Scenario:** A Web3 gaming company wants to airdrop tokens to 50,000 beta
 testers, most of whom have no wallet. Traditional airdrops lose 60–80% of users
-at the wallet-creation step. With Bridgelet, claim links arrive by email/SMS and
+at the wallet-creation step. With purpose-xyz-bridgelet, claim links arrive by email/SMS and
 the claim flow doubles as guided wallet onboarding.
 
 **Runnable sample (campaign airdrop with 14-day expiry):**
 
 ```ts
-import { createEphemeralAccount, notifyRecipient } from './bridgelet';
+import { createEphemeralAccount, notifyRecipient } from 'purpose-xyz/purpose-xyz-bridgelet';
 
 const testers: Array<{ email: string; tokens: string; gamerTag: string }> = [
   { email: 'tester1@example.com', tokens: '1000.00', gamerTag: 'nova-42' },
@@ -345,13 +345,13 @@ per-account single-use: a claimed link cannot be replayed.
 
 **Scenario:** An online marketplace wants to refund international customers
 quickly. Card refunds take days, international wires are expensive, and PayPal is
-not available everywhere. Bridgelet turns an approved refund into an instant
+not available everywhere. purpose-xyz-bridgelet turns an approved refund into an instant
 claimable payment.
 
 **Runnable sample (refund on approval):**
 
 ```ts
-import { createEphemeralAccount, notifyRecipient } from './bridgelet';
+import { createEphemeralAccount, notifyRecipient } from 'purpose-xyz/purpose-xyz-bridgelet';
 
 async function issueRefund(opts: { customerEmail: string; amount: string; orderId: string }) {
   const account = await createEphemeralAccount({
@@ -381,13 +381,13 @@ support tickets about "where's my refund" drop, and chargeback disputes decrease
 
 **Scenario:** A ride-sharing or delivery platform pays drivers in 20 countries,
 many of whom are unbanked. Traditional weekly payout cycles have high minimums
-and bank fees. Bridgelet enables daily (or even per-ride) payouts with no
+and bank fees. purpose-xyz-bridgelet enables daily (or even per-ride) payouts with no
 minimum withdrawal.
 
 **Runnable sample (end-of-day payout per driver):**
 
 ```ts
-import { createEphemeralAccount, notifyRecipient } from './bridgelet';
+import { createEphemeralAccount, notifyRecipient } from 'purpose-xyz/purpose-xyz-bridgelet';
 
 // Drivers who requested a payout today: earnings and destination phone.
 const payouts: Array<{ driverId: string; phone: string; earnings: string }> = [
@@ -441,7 +441,7 @@ app.post('/webhooks/claims', (req, res) => {
 
 ## Choosing the Right Use Case
 
-Use Bridgelet when:
+Use purpose-xyz-bridgelet when:
 
 | Criteria                  | Importance | Threshold                        |
 | ------------------------- | ---------- | -------------------------------- |

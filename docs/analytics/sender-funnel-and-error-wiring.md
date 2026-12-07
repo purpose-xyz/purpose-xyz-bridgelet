@@ -16,7 +16,7 @@ Emitter: `emitNetworkErrorDisplayed()` in `frontend/lib/error-displayed-network.
 
 | `error_type` | Trigger (§6) | Wire-up status |
 |---|---|---|
-| `network_unavailable` | Cannot reach Stellar network or Bridgelet API | [ ] network failure surfaces call the emitter |
+| `network_unavailable` | Cannot reach Stellar network or purpose-xyz-bridgelet API | [ ] network failure surfaces call the emitter |
 | `wallet_connection_failed` | Sender's wallet refused connection | [ ] wallet connect error surface calls the emitter |
 | `unknown` | Unclassified error | [ ] generic fallback error surface calls the emitter |
 

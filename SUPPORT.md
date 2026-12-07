@@ -1,11 +1,11 @@
-# Bridgelet Support Guide
+# purpose-xyz-bridgelet Support Guide
 
-Use this guide to choose the right channel and set expectations for getting help with Bridgelet.
+Use this guide to choose the right channel and set expectations for getting help with purpose-xyz-bridgelet.
 
 ## Channels and When to Use Them
 
-- **GitHub Issues** (`https://github.com/bridgelet-org/bridgelet/issues`): Bugs, regressions, incorrect docs, build failures, reproducible crashes. Please avoid using issues for general questions.
-- **GitHub Discussions** (`https://github.com/bridgelet-org/bridgelet/discussions`): How-to questions, architecture and design feedback, integration patterns, feature requests, roadmap discussion.
+- **GitHub Issues** (`https://github.com/purpose-xyz/purpose-xyz-bridgelet/issues`): Bugs, regressions, incorrect docs, build failures, reproducible crashes. Please avoid using issues for general questions.
+- **GitHub Discussions** (`https://github.com/purpose-xyz/purpose-xyz-bridgelet/discussions`): How-to questions, architecture and design feedback, integration patterns, feature requests, roadmap discussion.
 - **Documentation** (`./docs`): Start with the Architecture Overview, Getting Started, Integration Guide, and the [FAQ](./FAQ.md) before opening a new thread.
 - **Community channels:** None are active yet. Watch the repository or Discussions for announcements when a chat/real-time channel is opened.
 - **Email (sensitive or private topics):** `aminubabafatima8@gmail.com` for security concerns, private incidents, or when public channels are inappropriate. For vulnerabilities, follow the steps in `SECURITY.md` and do not open a public issue.

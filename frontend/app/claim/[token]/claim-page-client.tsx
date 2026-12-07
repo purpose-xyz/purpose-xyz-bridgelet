@@ -128,7 +128,7 @@ export function ClaimPageClient({ token, supportEmail, initialView }: ClaimPageC
       .catch(() => {
         if (!cancelled) {
           setLoadError(true);
-          // Cannot reach the Bridgelet API or Stellar network (§6 `network_unavailable`).
+          // Cannot reach the purpose-xyz-bridgelet API or Stellar network (§6 `network_unavailable`).
           analytics.errorDisplayed({
             journey: 'recipient',
             claimId: token,

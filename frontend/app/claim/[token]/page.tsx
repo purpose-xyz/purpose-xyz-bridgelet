@@ -22,7 +22,7 @@ export default async function ClaimPage({ params }: ClaimPageProps) {
   return (
     <PageShell
       title="Claim your payment"
-      description="A payment has been sent to you via Bridgelet. Review the details below and claim it to your Stellar wallet."
+      description="A payment has been sent to you via purpose-xyz-bridgelet. Review the details below and claim it to your Stellar wallet."
     >
       <div className="space-y-6">
         <ClaimPageClient

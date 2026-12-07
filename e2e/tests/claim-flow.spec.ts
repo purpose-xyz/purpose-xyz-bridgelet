@@ -14,7 +14,7 @@
  */
 
 import { test, expect } from '@playwright/test';
-import { hideNextDevPortal } from '../fixtures/bridgelet';
+import { hideNextDevPortal } from '../purpose-xyz/purpose-xyz-bridgelet';
 
 const VALID_TOKEN = 'e2e-claim-test-token-abc123';
 const INVALID_TOKEN = 'invalid-token-xyz';

@@ -1,6 +1,6 @@
-# Bridgelet Roadmap 🗺️
+# purpose-xyz-bridgelet Roadmap 🗺️
 
-This document outlines the development timeline, planned features, and community priorities for the Bridgelet project. Our goal is to create a robust, secure, and user-friendly infrastructure for onboarding non-crypto users to Stellar.
+This document outlines the development timeline, planned features, and community priorities for the purpose-xyz-bridgelet project. Our goal is to create a robust, secure, and user-friendly infrastructure for onboarding non-crypto users to Stellar.
 
 > **Note:** This roadmap is a living document and subject to change based on community feedback and project priorities.
 
@@ -8,7 +8,7 @@ This document outlines the development timeline, planned features, and community
 **Phase:** MVP Implementation 🚧  
 **Focus:** Building core primitives for ephemeral account creation and sweeping.
 
-We are currently focused on delivering the Minimum Viable Product (MVP) which allows for the basic lifecycle of a Bridgelet account: creation, funding, and claiming (sweeping).
+We are currently focused on delivering the Minimum Viable Product (MVP) which allows for the basic lifecycle of a purpose-xyz-bridgelet account: creation, funding, and claiming (sweeping).
 
 ## 2026 Timeline
 
@@ -81,11 +81,11 @@ We are currently focused on delivering the Minimum Viable Product (MVP) which al
 | [Example] Python SDK | 📝 Planned | #12 |
 | [Example] Dashboard UI | 🚧 In Progress | #45 |
 
-*Have a request? Open a [Feature Request](https://github.com/bridgelet-org/bridgelet/issues/new?template=feature_request.md).*
+*Have a request? Open a [Feature Request](https://github.com/purpose-xyz/purpose-xyz-bridgelet/issues/new?template=feature_request.md).*
 
 ## Long-term Vision 🔭
 
-Bridgelet aims to become the standard "invisible bridge" for the Stellar network. We envision a future where:
+purpose-xyz-bridgelet aims to become the standard "invisible bridge" for the Stellar network. We envision a future where:
 1.  **Any organization** can send funds to a phone number or email without worrying about crypto complexity.
 2.  **Users** are onboarded to non-custodial wallets progressively, only learning about keys when they are ready.
 3.  **Developers** have a plug-and-play solution for last-mile crypto delivery.
@@ -93,6 +93,6 @@ Bridgelet aims to become the standard "invisible bridge" for the Stellar network
 ## Feedback & Input
 
 We build in the open. You can influence this roadmap by:
-- Voting on [GitHub Discussions](https://github.com/bridgelet-org/bridgelet/discussions)
+- Voting on [GitHub Discussions](https://github.com/purpose-xyz/purpose-xyz-bridgelet/discussions)
 - Contributing code or documentation
 - Joining our community calls (Announced in Discussions)

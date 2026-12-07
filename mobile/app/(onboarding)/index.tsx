@@ -24,7 +24,7 @@ interface OnboardingSlide {
 }
 
 const ONBOARDING_DATA: OnboardingSlide[] = [
-  { id: '1', title: 'Welcome to Bridgelet', description: "The easiest way to send and claim crypto, even without a wallet.", icon: '👋', color: '#3B82F6' },
+  { id: '1', title: 'Welcome to purpose-xyz-bridgelet', description: "The easiest way to send and claim crypto, even without a wallet.", icon: '👋', color: '#3B82F6' },
   { id: '2', title: 'Ephemeral Accounts', description: "We create secure, single-use accounts that hold your funds until you're ready.", icon: '⏳', color: '#8B5CF6' },
   { id: '3', title: 'Walletless Claiming', description: 'No seed phrases or complicated setup. Claim your funds with just a few taps.', icon: '🚀', color: '#10B981' },
   { id: '4', title: 'Secure Transfer', description: 'Once claimed, your funds are automatically moved to your permanent wallet.', icon: '🛡️', color: '#F59E0B' },

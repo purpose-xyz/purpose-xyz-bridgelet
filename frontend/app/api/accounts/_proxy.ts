@@ -14,7 +14,7 @@ class ConfigError extends Error {}
 function assertConfigured(): { sdkUrl: string; sdkToken: string } {
   if (!SDK_URL || !SDK_TOKEN) {
     console.error(
-      '[bridgelet/accounts] Missing required env vars: BRIDGELET_SDK_URL and/or BRIDGELET_SDK_TOKEN',
+      '[purpose-xyz-bridgelet/accounts] Missing required env vars: BRIDGELET_SDK_URL and/or BRIDGELET_SDK_TOKEN',
     );
     throw new ConfigError();
   }
@@ -68,7 +68,7 @@ export async function forwardAccountsRequest(
   } catch (err) {
     const isAbort = err instanceof Error && err.name === 'AbortError';
     console.error(
-      `[bridgelet/accounts] upstream fetch failed (requestId=${requestId})`,
+      `[purpose-xyz-bridgelet/accounts] upstream fetch failed (requestId=${requestId})`,
       isAbort ? 'timed out' : err,
     );
     return NextResponse.json(
